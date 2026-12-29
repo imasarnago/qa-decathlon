@@ -62,3 +62,17 @@ Test results are generated in `target/surefire-reports/`.
 
 Imanol Carrozzo Sarnago – Computer Science student at FaMAF, UNC.
 [GitHub](https://github.com/imasarnago)
+
+
+
+Comando util para inicializar proyecto selenium:
+
+mvn archetype:generate \
+  -DgroupId=com.empresa.qa \
+  -DartifactId=selenium-qa \
+  -Dversion=1.0-SNAPSHOT \
+  -DarchetypeArtifactId=maven-archetype-quickstart \
+  -DinteractiveMode=false
+
+mv selenium-qa/pom.xml selenium-qa/src .
+rmdir selenium-qa
